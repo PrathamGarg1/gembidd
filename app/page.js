@@ -84,7 +84,7 @@ export default function Home() {
             />
             {hasSearched && !loading && searchQuery && (
               <div className="text-center text-sm text-gray-500 dark:text-gray-400">
-                Showing results for: <span className="font-medium text-gray-700 dark:text-gray-200">"{searchQuery}"</span>
+                Showing results for: <span className="font-medium text-gray-700 dark:text-gray-200">&quot;{searchQuery}&quot;</span>
               </div>
             )}
           </div>
